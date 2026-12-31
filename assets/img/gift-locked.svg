@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Подарок спрятан">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#FFD36B" stop-opacity=".65"/>
+      <stop offset=".5" stop-color="#F5A623" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0B2A5B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B4A94"/>
+      <stop offset="1" stop-color="#081C3D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E8961A"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="320" cy="215" r="225" fill="url(#glow)"/>
+
+  <g fill="#FFD36B">
+    <path d="M150 120l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" opacity=".8"/>
+    <path d="M492 96l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".7"/>
+    <path d="M510 250l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" opacity=".55"/>
+    <path d="M132 236l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" opacity=".5"/>
+  </g>
+
+  <g opacity=".97">
+    <path d="M180 252 Q180 190 240 180 L400 180 Q460 190 460 252 L460 330 Q460 352 438 352 L202 352 Q180 352 180 330 Z" fill="url(#chest)" stroke="#2F66B5" stroke-width="3"/>
+    <rect x="180" y="244" width="280" height="18" rx="7" fill="#215AA8"/>
+    <rect x="180" y="308" width="280" height="10" fill="#123A7A" opacity=".6"/>
+    <rect x="290" y="234" width="60" height="68" rx="12" fill="url(#gold)"/>
+    <circle cx="320" cy="262" r="10" fill="#0B2A5B"/>
+    <rect x="315.5" y="262" width="9" height="22" rx="4.5" fill="#0B2A5B"/>
+    <path d="M180 300 Q180 190 240 180 L400 180 Q460 190 460 300" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/>
+  </g>
+
+  <text x="320" y="428" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="22" font-weight="700" fill="#9DB7DD">Здесь спрятан подарок</text>
+</svg>
